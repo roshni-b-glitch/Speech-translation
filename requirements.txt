@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+openai-whisper
+transformers==4.35.0
+torch
+gtts
+python-multipart
+sentencepiece
+requests
+librosa
+soundfile
